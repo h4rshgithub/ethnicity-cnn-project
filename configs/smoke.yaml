@@ -1,0 +1,16 @@
+seed: 42
+num_classes: 4
+batch_size: 8
+num_workers: 0
+epochs: 1
+lr: 0.0005
+weight_decay: 0.0001
+image_size: 128
+center_crop_ratio: 0.72
+data_root: data
+device: auto
+class_names:
+  - class_0
+  - class_1
+  - class_2
+  - class_3
